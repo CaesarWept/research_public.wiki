@@ -1,6 +1,6 @@
 Forked from: https://github.com/quantopian/research_public
 
-Lecture 1: Introduction to Research — [[📝Lecture Notebooks](https://github.com/CaesarWept/research_public/notebooks/lectures/Introduction_to_Research)] [[▶️Video](https://www.youtube.com/watch?v=W-TlWzwM208)]
+Lecture 1: Introduction to Research — [[📝Lecture Notebooks](https://github.com/CaesarWept/research_public/tree/master/notebooks/lectures/Introduction_to_Research)] [[▶️Video](https://www.youtube.com/watch?v=W-TlWzwM208)]
 
 Lecture 2: Introduction to Python — [[📝Lecture Notebooks](https://github.com/quantopian/research_public/tree/master/notebooks/lectures/Introduction_to_Python)] [[▶️Video](https://www.youtube.com/watch?v=bQUWLkKzpxE)]
 
